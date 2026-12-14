@@ -35,3 +35,8 @@ On some Windows computers, use `py` in place of `python`, and `py -m` before `pi
 
 ## Limitations
 The data is a single monthly view, so it shows no trends. The model's high score (R2 0.995) is expected because profit is calculated from the cost columns.
+
+## Author
+Aniket Pandit · [Linkedin](https://www.linkedin.com/in/aniket-pandit0990/) · [GitHub](https://github.com/Aniket-0990)
+
+
