@@ -20,7 +20,7 @@ Restaurants use several order channels but cannot clearly see how much they depe
 | `app.py` | Streamlit dashboard |
 | `common.py` | Shared functions |
 | `data/` | Dataset |
-| `outputs/` | Images in png |
+| `outputs/` | Images |
 
 ## Tools
 Python, pandas, numpy, matplotlib, Plotly, Streamlit, Jupyter
