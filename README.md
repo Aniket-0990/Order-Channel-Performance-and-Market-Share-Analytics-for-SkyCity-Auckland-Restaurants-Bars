@@ -11,8 +11,6 @@ Restaurants use several order channels but cannot clearly see how much they depe
 - **603 restaurants** get more than 70% of orders from the two delivery apps.
 - Channel mix differs by cuisine and segment, but hardly by subregion.
 
-![Net profit margin by channel](outputs/margin.png)
-
 ## What is inside
 | File | Purpose |
 |---|---|
